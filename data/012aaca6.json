@@ -1,0 +1,103 @@
+{
+  "doc_id": "012aaca6",
+  "filename": "23B81A6781_Hemanth.pdf",
+  "pdf_path": "uploads\\012aaca6_23B81A6781_Hemanth.pdf",
+  "text_preview": "Hemanth Naga Sai Kumar Jalleda\n\nEmail:hnsk9399999945@gmail.com |LeetCode: hemanthnsk | CodeChef : merry fest_65 |\nLinkedIn: hemanth-naga-sai-kumar | \u2014_ Github:hnsk18 | +91 901-449-7207\n\nPROFILE\n\nComputer Science undergraduate with a 9.14 CGPA and experience building scalable backend and full-stack\napplications using Node.js, React, and SQL. Strong problem-solving skills with 350+ LeetCode problems solved and\nhands-on experience in hackathon-based product development.\n\nEDUCATION\n\nComputer Science",
+  "classification": {
+    "category": "resume",
+    "confidence": 0.8
+  },
+  "metadata": {
+    "title": "Hemanth Naga Sai Kumar Jalleda",
+    "category": "resume",
+    "keywords": [
+      "science",
+      "platform",
+      "scalable",
+      "backend",
+      "hackathon",
+      "data",
+      "leetcode",
+      "computer",
+      "experience",
+      "full"
+    ],
+    "entities": {
+      "emails": [
+        "hnsk9399999945@gmail.com"
+      ],
+      "dates": [],
+      "phones": [],
+      "amounts": []
+    }
+  },
+  "analytics": {
+    "pages": 1,
+    "word_count": 294,
+    "char_count": 2061,
+    "keyword_counts": [
+      {
+        "word": "science",
+        "count": 5
+      },
+      {
+        "word": "platform",
+        "count": 5
+      },
+      {
+        "word": "scalable",
+        "count": 4
+      },
+      {
+        "word": "backend",
+        "count": 4
+      },
+      {
+        "word": "hackathon",
+        "count": 4
+      },
+      {
+        "word": "data",
+        "count": 4
+      },
+      {
+        "word": "leetcode",
+        "count": 3
+      },
+      {
+        "word": "computer",
+        "count": 3
+      },
+      {
+        "word": "experience",
+        "count": 3
+      },
+      {
+        "word": "full",
+        "count": 3
+      },
+      {
+        "word": "stack",
+        "count": 3
+      },
+      {
+        "word": "using",
+        "count": 3
+      },
+      {
+        "word": "mongodb",
+        "count": 3
+      },
+      {
+        "word": "campus",
+        "count": 3
+      },
+      {
+        "word": "mental",
+        "count": 3
+      }
+    ]
+  },
+  "summary": "- **Education**: Computer Science undergraduate (2023\u20132027) with a 9.14 CGPA; completed Intermediate-MPC with 95.5%.\n- **Skills**: Proficient in Python, Java, React, Node.js, SQL, MongoDB, and REST APIs; strong in Data Structures & Algorithms.\n- **Achievements**: Top 4.61% on LeetCode (350+ problems solved, 1895 rating); Top 6 in a 36-hour GDG hackathon for a mental health platform.\n- **Projects**:\n  - *Sevak*: Mental health support platform (hackathon project).\n  - *LinkUp*: Full-stack social networking platform (Java, Spring Boot, SQL).\n- **Courses**: Completed Python for Data Science (NPTEL), MongoDB, and a Data Science internship.\n- **Contact**: Email, LeetCode, CodeChef, LinkedIn, GitHub, and phone provided.",
+  "chunk_count": 5
+}
